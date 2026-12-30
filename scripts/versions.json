@@ -1,0 +1,27 @@
+{
+  "paperbanana": [
+    "dwzhu-pku/PaperBanana",
+    "9ceea039be86dd40294361856a4b7bf097d9e2b7",
+    "27f9a11f1da37bc412a48145573285ad77e03815f8928f090c3960176cab69bf"
+  ],
+  "crafteditor": [
+    "HaozheZhao/Crafter",
+    "6398457f33179a45ff581f7d73efdcf92be2cd82",
+    "fc1a7d7027a5773186bf0218cc72c322cfe725b8e83660fc36608bcbab35abe2"
+  ],
+  "sam3": [
+    "facebookresearch/sam3",
+    "31cb7e624e4fe95301b1be1d4e809111593d2e45",
+    "b5d93fa6f000ab42b1768e8c0f00074004165fabd55dfd9947347fa36ffd0a2f"
+  ],
+  "benchmark": "2ac62aa3e9118d0ea8d169d00a8c3b0f05b9cb09",
+  "parquet": {
+    "ref": "bb571a58c01c58fae8288427719cd89bfb3fd58b4a9ff7f1a6ece89f243fa23c",
+    "test": "c69e7e6eba4659345bbc5ab015a870dcedc075e77b91cf9b5f440b34843439b4"
+  },
+  "json": {
+    "ref": "03ac58d3d0f24df7c88ab9581cf330a05dec4982c4f96c91dc03dc3cc0f65906",
+    "test": "d9750d9a9074fc61536506e18ead3f6e9cc45e883054dd916e43cf6c07209726"
+  },
+  "checkpoint": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e"
+}

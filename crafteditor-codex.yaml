@@ -1,0 +1,4 @@
+models:
+  llm: gpt-6.3-astra
+  vlm: gpt-6.3-astra
+  generator: codex-imagegen

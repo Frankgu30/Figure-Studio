@@ -1,0 +1,16 @@
+{
+  "mode": "mixed",
+  "codex_model": "gpt-6.3-astra",
+  "api": {
+    "base_url": "https://api.openai.com/v1",
+    "key_env": "FIGURE_API_KEY",
+    "image_protocol": "images"
+  },
+  "groups": {
+    "light":     {"backend": "api", "model": "YOUR_TEXT_MODEL"},
+    "visual":    {"backend": "api", "model": "YOUR_VISION_MODEL"},
+    "reasoning": {"backend": "api", "model": "YOUR_MULTIMODAL_REASONING_MODEL"},
+    "image":     {"backend": "codex"}
+  },
+  "routes": {}
+}
